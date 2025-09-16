@@ -1,0 +1,13 @@
+p {
+    padding: 12px;
+    border: 8px solid lightskyblue;
+    width: 300px;
+    float: right;
+    margin: 10px;
+}
+
+img {
+    padding: 3px;
+    border: 5px solid lightcoral;
+    float: left;
+}
